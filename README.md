@@ -54,6 +54,19 @@ Data visualizations were used to identify sales trends, compare
 product categories, evaluate regional profitability, and identify
 top-performing products.
 
+## 📊 Data Visualizations
+
+### 1. Monthly Sales Trend
+![Monthly Sales Trend](monthly_sales_trend.png)
+
+### 2. Sales by Category
+![Sales by Category](sales_by_category.png)
+
+### 3. Profit by Region
+![Profit by Region](profit_by_region.png)
+
+### 4. Top 10 Products by Sales
+![Top 10 Products](top_10_products.png)
 
 ## 👩‍💻 Author
 **Manasvi Dobahl**
