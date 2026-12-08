@@ -31,19 +31,29 @@ This project focuses on analysing a Superstore sales dataset using Python to dis
 8. Top 10 products by sales.
 9. Data visualisation using charts.
 
-## 💡 Key Insights
-- Technology generated the highest sales among the three categories.
-- The West region recorded the highest total profit.
-- November recorded the highest monthly sales.
-- Canon imageCLASS 2200 Advanced Copier was the top-selling product by total sales.
+## 📊 Key Business Insights
 
-## 🚀 Learning Outcomes
+1. Technology is the highest-selling product category.
+2. The West region generates the highest profit.
+3. The Central region generates the lowest profit.
+4. Monthly sales show fluctuations, with strong performance towards the end of the year.
+5. Canon imageCLASS 2200 Advanced Copier is the top product by sales.
+
+ ## 🚀 Learning Outcomes
 Through this project, I practised:
 - Data manipulation using Pandas.
 - Grouping and aggregating datasets.
 - Working with date and time data.
 - Creating meaningful visualisations.
 - Extracting business insights from raw data.
+ 
+## 🏁 Conclusion
+
+This project helped analyse Superstore sales data using Python.
+Data visualizations were used to identify sales trends, compare
+product categories, evaluate regional profitability, and identify
+top-performing products.
+
 
 ## 👩‍💻 Author
 **Manasvi Dobahl**
