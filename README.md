@@ -68,6 +68,10 @@ top-performing products.
 ### 4. Top 10 Products by Sales
 ![Top 10 Products](top_10_products.png)
 
+## Excel Dashboard
+
+[Download Excel Sales Dashboard](Superstore_Sales_Dashboard.xlsx)
+
 ## 👩‍💻 Author
 **Manasvi Dobahl**
 
